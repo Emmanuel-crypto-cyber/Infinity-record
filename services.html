@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Records - Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Détails des services d'Infinity Records : enregistrement, mixage, mastering, direction artistique.">
+</head>
+<body>
+    <!-- Header (identique à l'accueil) -->
+    <header class="header">
+        <div class="container-header">
+            <div class="logo">
+                <img src="infinity records.png" alt="Infinity Record Logo" class="logo-img">
+                <span class="logo-text">INFINITY<br>RECORD</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#home" class="nav-link">Accueil</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="reservation.html" class="nav-link">Réservation</a>
+            </nav>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO / INTRO -->
+    <section class="hero" style="min-height:40vh; display:flex; align-items:center;">
+        <div class="hero-overlay" style="position:relative; padding:4rem 2rem; width:100%;">
+            <div class="hero-content" style="max-width:900px; margin:0 auto;">
+                <h1 class="hero-title">NOS SERVICES<br>DE DÉTAILS &AMP; PROCESS</h1>
+                <p class="hero-subtitle">Découvrez nos processus, équipements et ce que vous obtenez pour chaque prestation. Réservez facilement votre session.</p>
+                <div class="hero-buttons">
+                    <a href="reservation.html" class="btn btn-primary">RÉSERVER UNE SESSION</a>
+                    <a href="#services-list" class="btn btn-secondary">VOIR LES DÉTAILS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES DETAILLED -->
+    <section class="services" id="services-list">
+        <div class="services-container">
+            <h2 class="services-title">DÉTAILS DES SERVICES</h2>
+
+            <div class="services-grid">
+                <!-- Enregistrement -->
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-microphone"></i></div>
+                    <h3>Enregistrement Studio</h3>
+                    <p>Prise en charge complète : captation voix, instruments, overdubs. Ingénieur dédié, préamplis haut de gamme et micros vintage/modernes selon vos besoins.</p>
+                    <ul style="text-align:left; margin-top:1rem; color:var(--text-gray);">
+                        <li><strong>Équipements :</strong> Neumann, Shure, API, Universal Audio.</li>
+                        <li><strong>Durée typique :</strong> 2–8 heures/session (adaptable).</li>
+                        <li><strong>Livrables :</strong> pistes stéréo + stems sur demande.</li>
+                    </ul>
+                    <div style="margin-top:1rem; display:flex; gap:0.75rem; justify-content:center;">
+                        <a href="reservation.html" class="btn btn-primary">Réserver Enregistrement</a>
+                        <a href="#contact" class="btn btn-secondary">Nous Contacter</a>
+                    </div>
+                </article>
+
+                <!-- Mixage -->
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-sliders-h"></i></div>
+                    <h3>Mixage Professionnel</h3>
+                    <p>Mixage analogique/numérique réalisé par nos ingénieurs pour obtenir espace, clarté et équilibre. Jusqu'à 3 révisions incluses.</p>
+                    <ul style="text-align:left; margin-top:1rem; color:var(--text-gray);">
+                        <li><strong>Process :</strong> Écoute critique, nettoyage, réglages d'égalisation, compression, spatialisation.</li>
+                        <li><strong>Format de livraison :</strong> WAV 24-bit / 48kHz, MP3 sur demande.</li>
+                        <li><strong>Délai :</strong> 3–7 jours ouvrés selon charge.</li>
+                    </ul>
+                    <div style="margin-top:1rem; display:flex; gap:0.75rem; justify-content:center;">
+                        <a href="reservation.html" class="btn btn-primary">Réserver Mixage</a>
+                        <a href="#" class="btn btn-secondary">Demander un Devis</a>
+                    </div>
+                </article>
+
+                <!-- Mastering -->
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-waveform"></i></div>
+                    <h3>Mastering Premium</h3>
+                    <p>Optimisation finale pour streaming, radio et pressage. Contrôle de dynamique, égalisation de précision et contrôle du loudness (LUFS).</p>
+                    <ul style="text-align:left; margin-top:1rem; color:var(--text-gray);">
+                        <li><strong>Objectifs :</strong> Cohérence d'album, compatibilité streaming, punch et définition.</li>
+                        <li><strong>Livrables :</strong> Master final (WAV), DDP ou fichiers encodés (MP3, AAC) sur demande.</li>
+                        <li><strong>Révisions :</strong> 2 révisions incluses.</li>
+                    </ul>
+                    <div style="margin-top:1rem; display:flex; gap:0.75rem; justify-content:center;">
+                        <a href="reservation.html" class="btn btn-primary">Réserver Mastering</a>
+                        <a href="#" class="btn btn-secondary">Spécifications Techniques</a>
+                    </div>
+                </article>
+
+                <!-- Direction Artistique -->
+                <article class="service-card">
+                    <div class="service-icon"><i class="fas fa-compact-disc"></i></div>
+                    <h3>Direction Artistique</h3>
+                    <p>Accompagnement créatif : choix du son, coaching d'interprétation, stratégie de sortie et branding musical.</p>
+                    <ul style="text-align:left; margin-top:1rem; color:var(--text-gray);">
+                        <li><strong>Sessions :</strong> Brief créatif, ateliers studio, stratégie de communication.</li>
+                        <li><strong>Résultat :</strong> Plan artistique et kit de promotion.</li>
+                    </ul>
+                    <div style="margin-top:1rem; display:flex; gap:0.75rem; justify-content:center;">
+                        <a href="reservation.html" class="btn btn-primary">Réserver Direction</a>
+                        <a href="#contact" class="btn btn-secondary">Collaboration</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- CTA Booking -->
+            <div class="cta" style="margin-top:3rem;">
+                <div class="cta-content">
+                    <h2>PRÊT À PASSER EN STUDIO ?</h2>
+                    <a href="reservation.html" class="btn btn-primary">RÉSERVER MAINTENANT</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (identique) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>ACCUEIL</h4>
+                <ul>
+                    <li><a href="index.html#home">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Nous Contacter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>PAGES</h4>
+                <ul>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>NOUS SUIVRE</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Infinity Record - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
