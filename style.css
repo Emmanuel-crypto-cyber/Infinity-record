@@ -230,21 +230,29 @@ body {
    ========================================== */
 
 .btn {
-    padding: 12px 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 12px 22px;
     border: 2px solid var(--primary-cyan);
     background: transparent;
     color: var(--primary-cyan);
-    font-size: 0.85rem;
+    font-size: 0.95rem;
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     cursor: pointer;
-    border-radius: 5px;
-    transition: var(--transition);
+    border-radius: 6px;
+    transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.12s ease, color 0.25s ease;
     position: relative;
     z-index: 1;
     overflow: hidden;
     text-decoration: none;
+    box-sizing: border-box;
+    line-height: 1;
+    white-space: nowrap;
+    min-height: 48px;
 }
 
 .btn::before {
@@ -286,6 +294,39 @@ body {
     color: var(--dark-bg);
     box-shadow: var(--glow-shadow);
     transform: translateY(-3px);
+}
+
+/* Button states */
+.btn:focus {
+    outline: none;
+    box-shadow: 0 0 18px rgba(0,212,255,0.25), 0 0 6px rgba(0,212,255,0.12) inset;
+}
+.btn:active {
+    transform: translateY(1px) scale(0.995);
+    box-shadow: 0 0 8px rgba(0,212,255,0.12) inset;
+}
+.btn[disabled], .btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Allow wrapping on very small screens */
+@media (max-width: 420px) {
+    .btn { white-space: normal; padding: 12px 18px; }
+}
+
+/* Service icons SVG styling (neon mastering icon) */
+.service-icon svg {
+    width: 3rem;
+    height: 3rem;
+    color: var(--primary-cyan);
+    fill: currentColor;
+    transition: var(--transition);
+    filter: drop-shadow(0 0 12px rgba(0,212,255,0.45));
+}
+
+.service-card:hover .service-icon svg {
+    transform: scale(1.12) rotate(6deg);
 }
 
 /* Ripple effect (used by script.js) */
@@ -455,6 +496,32 @@ body {
     font-size: 0.95rem;
     color: var(--text-gray);
     line-height: 1.6;
+}
+
+/* Ensure consistent button sizing inside service cards */
+.service-card .btn {
+    min-width: 140px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+/* Secondary buttons in cards should have transparent background by default */
+.service-card .btn.btn-secondary {
+    background: transparent;
+    color: var(--primary-cyan);
+    border: 2px solid rgba(0,212,255,0.35);
+}
+
+/* Make card buttons stack on very small screens */
+@media (max-width: 420px) {
+    .service-card .btn { width: 100%; }
+    .services-grid { grid-template-columns: 1fr !important; }
 }
 
 /* ==========================================
